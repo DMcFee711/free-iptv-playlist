@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/us.xml.gz,https://i.mjh.nz/SamsungTVPlus/us.xml.gz,https://i.mjh.nz/Plex/us.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://i.mjh.nz/world/epg.xml.gz"
-# Generated 2026-11-21 09:19 EST — legal US free/FAST channels for TiviMate
+# Generated 2026-11-21 10:17 EST — legal US free/FAST channels for TiviMate
 # Sources: Pluto TV, Samsung TV Plus, Plex, Roku (official FAST) + selected public/PBS streams + curated holiday/ski webcams
 #EXTINF:-1 tvg-id="USBC39000171G" tvg-name="ABC News Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="01 News",ABC News Live
 https://jmp2.uk/stvp-USBC39000171G
@@ -45,6 +45,8 @@ https://jmp2.uk/rok-307cbde3d30957828ff68b3b979d6958.m3u8
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/channel-news-asia.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f6b8e5900b0950040d0f2af" tvg-name="Cheddar" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4947c924b33dec83b2b00bb560bf2eb6.png" group-title="01 News",Cheddar
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f6b8e5900b0950040d0f2af/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="d0d9af56b7735c318b66afe21089d028" tvg-name="Cleveland 19 News Plus" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d0d9af56b7735c318b66afe21089d028/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684345937107_WOIO_EPG%2526Hud_LogoWOIO_HUD_logo_260x147.png" group-title="01 News",Cleveland 19 News Plus
 https://jmp2.uk/rok-d0d9af56b7735c318b66afe21089d028.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66b4fcc2530e39ea2ee79545" tvg-name="CNN Headlines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="01 News",CNN Headlines
@@ -113,6 +115,8 @@ https://jmp2.uk/rok-d53b1fb8c41f574387cde82d084515ea.m3u8
 https://jmp2.uk/stvp-USAJ4300005PJ
 #EXTINF:-1 tvg-id="ABC.us@WSOCTV" tvg-name="ABC WSOC-TV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="02 Local/Public",ABC WSOC-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62a22a2ed95f6a0c0146cc73" tvg-name="Local Now Charlotte" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4bcf4eca-d351-43a2-a444-6cd5fa1382ed/LN_Charlotte_logo_dark.png" group-title="02 Local/Public",Local Now Charlotte
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62a22a2ed95f6a0c0146cc73/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-name="PBS SCETV" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="02 Local/Public",PBS SCETV
 https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62441750cc4140a6505193e4" tvg-name="Very Carolina by WXII" tvg-logo="https://provider-static.plex.tv/epg/cms/staging/30a138c8-b946-4763-8079-ffb2e3115b97/WXII_carolina_logo.png" group-title="02 Local/Public",Very Carolina by WXII
@@ -537,6 +541,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-628bb0eafcb4
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62efbb8652f7d73061eec498/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6ad29b265374a1e72d134645" tvg-name="Always Christmas" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e10faf1a-d8bc-4f61-aac1-0e27f7c1c838/Always_Christmas_Logo_-_1500x1000WHITERDX.png" group-title="06 Entertainment",Always Christmas
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ad29b265374a1e72d134645/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6838eb6a38304666c89d4e3d" tvg-name="Amasian TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/464ba63c-620f-4b2b-8de3-e69c3bc3ee4e/Amasian_TV_logo_dark_-_Jason_Hwang.png" group-title="06 Entertainment",Amasian TV
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6838eb6a38304666c89d4e3d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d" tvg-name="AMC Thrillers" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6e7af423114c9f735d17e142783f233a.png" group-title="06 Entertainment",AMC Thrillers
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="3580b15015379c4256440b0e119d46ed" tvg-name="America's Got Talent" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3580b15015379c4256440b0e119d46ed/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775265472400_AGT_HUD_260x147_CenterAligned.png" group-title="06 Entertainment",America's Got Talent
@@ -575,6 +581,8 @@ https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8
 https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8
 #EXTINF:-1 tvg-id="5f7796e470510900070d4e3d" tvg-name="Beverly Hillbillies" tvg-logo="https://images.pluto.tv/channels/5f7796e470510900070d4e3d/colorLogoPNG_1731835751688.png" group-title="06 Entertainment",Beverly Hillbillies
 https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69a1f84e8d9f2822f6f50639" tvg-name="Beyblade" tvg-logo="https://provider-static.plex.tv/epg/cms/production/41698267-3ad1-44b3-935c-def90028303a/Beyblade_Logo_1500x1000_LightAndDark.png" group-title="06 Entertainment",Beyblade
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69a1f84e8d9f2822f6f50639/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64f101b1c4b308f2fe3e7c0c" tvg-name="Beyond Belief" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1837808e-79a1-439e-9ae2-ff9c4b200b81/FilmRise_BeyondBelief_Logo_Whiterdx.png" group-title="06 Entertainment",Beyond Belief
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64f101b1c4b308f2fe3e7c0c/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64d2c6acb18b113e0c61012a" tvg-name="Beyond Paranormal" tvg-logo="https://provider-static.plex.tv/epg/cms/production/896a3833-8bc3-4d75-8562-756070f8c4f0/beyond_paranormal_WHITE_Bryan_Mcdaid.png" group-title="06 Entertainment",Beyond Paranormal
@@ -583,8 +591,12 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64d2c6acb18b
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-689e1f0dd84bfb3d54b6756f/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a2b83ef7180d8d2ca77f60" tvg-name="Bizarre Foods with Andrew Zimmern" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2caec99a-31fd-4a16-a158-5fe3ea530f59/BizarreFoodsWithAndrewZimmern_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Bizarre Foods with Andrew Zimmern
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a2b83ef7180d8d2ca77f60/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-67cbd119cc5136329877e096" tvg-name="Bloodline Detectives Hosted by Nancy Grace" tvg-logo="https://provider-static.plex.tv/epg/cms/production/32c4556a-19e2-4482-8ebe-95bce70ea875/Plex_FilmRise_BloodlineDetectives_WHITE_LOGO.png" group-title="06 Entertainment",Bloodline Detectives Hosted by Nancy Grace
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67cbd119cc5136329877e096/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="68e9913c4a666b9054849832" tvg-name="Bonanza" tvg-logo="https://images.pluto.tv/channels/68e9913c4a666b9054849832/colorLogoPNG_1762379692322.png" group-title="06 Entertainment",Bonanza
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68fb0375004ccee30be51252" tvg-name="Bonanza-Billies TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c453427e-2772-43e8-8025-8df357849a3a/BonanzaBilliesTV_1500x1000_ChannelHeroTitleTreatment_Color_Erica_Frager.png" group-title="06 Entertainment",Bonanza-Billies TV
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68fb0375004ccee30be51252/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5ef11487d33ab9004048a1d3" tvg-name="BOOT" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png" group-title="06 Entertainment",BOOT
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5ef11487d33ab9004048a1d3/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="83d43dc731781826c0e004c1fa879a5f" tvg-name="Braxton Family Values" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/83d43dc731781826c0e004c1fa879a5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1763398151629_WEtv_BFV_ChannelLogo_EPG_260x147_InfoHUD2_Horiz_efefef_Bill_Watts.png" group-title="06 Entertainment",Braxton Family Values
@@ -617,6 +629,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-634700569d64
 https://jmp2.uk/rok-a4c928aa7928e5703f2918ef18904463.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64fb8ec0214cf8b3b54b5ec8" tvg-name="Cine EstrellaTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/09f86900-5fce-4b68-944a-a52733ca2ec2/cine-logo_color_-_Erick_Ramirez1500x1000.png" group-title="06 Entertainment",Cine EstrellaTV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64fb8ec0214cf8b3b54b5ec8/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-67db0a3892cb453db28ab020" tvg-name="Cine Romántico" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2ab2cd76-5edc-40f5-bcc2-d8da795c0d9b/1500x1000.Cine_Romantico_Logo_All_White.png" group-title="06 Entertainment",Cine Romántico
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67db0a3892cb453db28ab020/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="USAK3508709A" tvg-name="CINEVAULT: Westerns" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508709A_20261113T181146SQUARE.png" group-title="06 Entertainment",CINEVAULT: Westerns
 https://jmp2.uk/stvp-USAK3508709A
 #EXTINF:-1 tvg-id="USBA300035FV" tvg-name="Circle" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300035FV_20240528T020917SQUARE.png" group-title="06 Entertainment",Circle
@@ -695,6 +709,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f688faf615
 https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-65f0cae2046e6131ecc3183f" tvg-name="EarthXtra" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6b0966e5d90288e08bae81a080108d96.png" group-title="06 Entertainment",EarthXtra
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65f0cae2046e6131ecc3183f/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6ae0f2316d548fc748c934b6" tvg-name="Eastenders" tvg-logo="https://provider-static.plex.tv/epg/cms/production/650a479f-74a1-4712-bd19-1f650759ac04/EastEnders_Logo_WHITE_BLK_BORDERRDX.png" group-title="06 Entertainment",Eastenders
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae0f2316d548fc748c934b6/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62ee76b5271f393d2d9f709a" tvg-name="Easy Listening" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png" group-title="06 Entertainment",Easy Listening
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62ee76b5271f393d2d9f709a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-618ab1f175913b296fbe56db" tvg-name="Eddie's Wonderland" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd9a627d-2210-4c79-95d9-ff2d359d33e6/Eddies-Wonderland_logo_dark.png" group-title="06 Entertainment",Eddie's Wonderland
@@ -721,6 +737,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6896595a58a6
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a2b6ebf7180d8d2ca77f5e/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-635195e9ccee3e1547a8831a" tvg-name="Farscape" tvg-logo="https://provider-static.plex.tv/epg/cms/production/77115f01-d00a-4ef0-bb00-dcb3896e1c09/f5c7ee72e5a980b3ac2a31fd94e112e8.png" group-title="06 Entertainment",Farscape
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-635195e9ccee3e1547a8831a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6490c01f3b3ce9e1aaad95be" tvg-name="FashionTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="06 Entertainment",FashionTV
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6a023b768c3c8db908ecaee4" tvg-name="FEVA TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1c871a52-5087-4b97-b8f7-18c2514d664b/1500X1000_PNG_w__transparent_background__Logo_suitable_for_light_backgrounds_.png" group-title="06 Entertainment",FEVA TV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a023b768c3c8db908ecaee4/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="e63d49e8acd7557596d091b3fa262999" tvg-name="FGTeeV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e63d49e8acd7557596d091b3fa262999/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1716490196649_FGTeeV_HUD_logo_260x147.png" group-title="06 Entertainment",FGTeeV
@@ -753,6 +771,8 @@ https://jmp2.uk/rok-4010582bb66b58a69151a4f552de0823.m3u8
 https://jmp2.uk/stvp-USBB32000196O
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66e8d7600a1c525933947792" tvg-name="Four in a Bed" tvg-logo="https://provider-static.plex.tv/epg/cms/production/25ed8833-43c9-4e98-b4e0-ffa3b0dadf89/FourInABed_Logo_Jack_ArcherRDX.png" group-title="06 Entertainment",Four in a Bed
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66e8d7600a1c525933947792/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb" tvg-name="FRANCE 24" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5065d4c-eb84-4fd6-862f-655ff5ca01cd/france24fastenglish_logo_dark_-_David_COURET.png" group-title="06 Entertainment",FRANCE 24
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-678fe7959407a53556d3e8eb/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-636d46934ea1109a7d205a55" tvg-name="Free Movies Plus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b927ddc8-1ec7-4e82-896c-77028536e891/Free_Movies_plus_1500x1000rdx.png" group-title="06 Entertainment",Free Movies Plus
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-636d46934ea1109a7d205a55/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-697283d831b12b32a91db6bd" tvg-name="FreeTV Live" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c76bfce2-95b6-4ce7-b817-2eb3a3de13bf/FreeTV_Live.png" group-title="06 Entertainment",FreeTV Live
@@ -769,6 +789,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6933441e4b74
 https://jmp2.uk/stvp-USBD1200002PM
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6699937717c9985deeb74e39" tvg-name="Get.Factual" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d8ac3d3f-88be-4d2a-89f3-608f02e15728/GetFactual_Dark_Mode_Logordx.png" group-title="06 Entertainment",Get.Factual
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6699937717c9985deeb74e39/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a294d3e1a2934adfe851f5" tvg-name="Ghosts Are Real" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2354dc9b-6193-44a4-97e0-b9b876620fab/GhostsAreReal_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Ghosts Are Real
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a294d3e1a2934adfe851f5/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc76d" tvg-name="Glewed TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6025660-0b4a-4851-a805-4c61545642f9/glewed-tv.png" group-title="06 Entertainment",Glewed TV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea605474085f0040ddc76d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63f914bffe2c3d32e1a7929f" tvg-name="GLORY Kickboxing" tvg-logo="https://provider-static.plex.tv/epg/cms/production/24dfa4e0-5cba-4f17-afce-f325404ba01a/GLORY_Logo_Light_Nicholas_Olsen.png" group-title="06 Entertainment",GLORY Kickboxing
@@ -789,6 +811,8 @@ https://jmp2.uk/stvp-US44000027B
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63489eff90b96ef5e0eb3282/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="a4d5fe37a0f5592dee5dbbb242d73fac" tvg-name="Growing Up Hip Hop WeTV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a4d5fe37a0f5592dee5dbbb242d73fac/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1731689489118_Roku_GUHH_WEtv_HUD1_260x147_efefef.png" group-title="06 Entertainment",Growing Up Hip Hop WeTV
 https://jmp2.uk/rok-a4d5fe37a0f5592dee5dbbb242d73fac.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6a8786c4fa0d0293e2681b7c" tvg-name="GrowthDay Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png" group-title="06 Entertainment",GrowthDay Network
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a8786c4fa0d0293e2681b7c/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0" tvg-name="Gunsmoke" tvg-logo="https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png" group-title="06 Entertainment",Gunsmoke
 https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f8746eabd529300418246d9" tvg-name="GUSTOTV" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/dab1a7cb1336ecbd21e804d506b3ba61.png" group-title="06 Entertainment",GUSTOTV
@@ -801,6 +825,8 @@ https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fd115bdb7ef8d002dcf1820/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69153a4be449c6fdde65a65d" tvg-name="Hasbro Legends" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3f7bd94d-a610-44a5-b895-609f409644e9/PLEX_Logo_Light_Mode_WHT_TEXT_-_lucas_arechaga.png" group-title="06 Entertainment",Hasbro Legends
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69153a4be449c6fdde65a65d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93d6e8061ebfbca58c328" tvg-name="HBO Boxing" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2205acfa-68f4-4787-a9f5-0fdaa51a1922/HBOBoxing_Logo_Dark_1500x1000.png" group-title="06 Entertainment",HBO Boxing
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93d6e8061ebfbca58c328/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="dcecb48012b5c99824cb0b1667f4499c" tvg-name="Highway To Heaven" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/dcecb48012b5c99824cb0b1667f4499c/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1755912293749_HighwaytoHeaven_HUDlogo_centered_260x147.png" group-title="06 Entertainment",Highway To Heaven
 https://jmp2.uk/rok-dcecb48012b5c99824cb0b1667f4499c.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69791422623bdf0fc9bc3ea6" tvg-name="Historias de Corazón" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7720edee-5e05-4391-b46b-94579db1bf73/HDC_logo_light_-_Jordan_Warkol.png" group-title="06 Entertainment",Historias de Corazón
@@ -835,6 +861,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705eb052f
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6308fa9c0417b7074a4ad959/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6876f8e2e50e77c59c8940c0" tvg-name="In The Heat Of The Night by MGM" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5124527a-f21e-4f9a-b43a-6275fbf1aae3/ITHOTN_logo_dark_-_Carl_HoffelderRDX.png" group-title="06 Entertainment",In The Heat Of The Night by MGM
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6876f8e2e50e77c59c8940c0/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69011e71d320237a5a2d9f63" tvg-name="INTER 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/57fe10fd-e61b-4796-9afa-1cb853548709/channel_logo_dark.png_-_Ingrid_Barresi.png" group-title="06 Entertainment",INTER 24/7
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69011e71d320237a5a2d9f63/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="0597d2a4b388b1497a9bf48812e5d070" tvg-name="iShowSpeed TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0597d2a4b388b1497a9bf48812e5d070/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1778863314015_ishowspeed_logo_hud.png" group-title="06 Entertainment",iShowSpeed TV
 https://jmp2.uk/rok-0597d2a4b388b1497a9bf48812e5d070.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="06 Entertainment",ITV Deportes
@@ -875,18 +903,28 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-654a6d313713
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69bb1f002028859eafc637e1/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="223627443ebe5007b1b9461cc1ea297e" tvg-name="Life with Derek" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/223627443ebe5007b1b9461cc1ea297e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1788370831477_US_ROKU_LIFEWITHDEREK_INFOHUD_260x147.png" group-title="06 Entertainment",Life with Derek
 https://jmp2.uk/rok-223627443ebe5007b1b9461cc1ea297e.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6aa77752fc710687a8b4db43" tvg-name="Lionsgate Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b37f858b-d7d1-4456-bc42-871dd4b9c1d9/Plex_LGNetwork_Logo_Light_1500x1000.png" group-title="06 Entertainment",Lionsgate Network
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6aa77752fc710687a8b4db43/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="US18000078A" tvg-name="Little House on the Prairie" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000078A_20261016T175655SQUARE.png" group-title="06 Entertainment",Little House on the Prairie
 https://jmp2.uk/stvp-US18000078A
 #EXTINF:-1 tvg-id="5873fc21cad696fb37aa9054" tvg-name="Live Music" tvg-logo="https://images.pluto.tv/channels/5873fc21cad696fb37aa9054/colorLogoPNG.png" group-title="06 Entertainment",Live Music
 https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873" tvg-name="Living With Evil" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8476d5ef-088a-4f8e-9cf3-e87184aad49c/LivingWithEvil_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Living With Evil
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="5ce5a8954311f992edbe1da2" tvg-name="Logo Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ce5a8954311f992edbe1da2/colorLogoPNG_1731836723261.png" group-title="06 Entertainment",Logo Pluto TV
 https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6196c9241d310bf925e02616" tvg-name="Lone Star" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="06 Entertainment",Lone Star
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6196c9241d310bf925e02616/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a1b02777649467da169f14" tvg-name="Love & Marriage" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c8f1b6ec-268a-46d3-9b0c-0934c9b89680/Love_Marriage_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Love & Marriage
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a1b02777649467da169f14/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-684059c5f36ba25bbd7fb81d" tvg-name="Love After Lockup We TV" tvg-logo="https://provider-static.plex.tv/5/epg/channels/logos/gracenote/523ba8f27e7a00c542f555eee93ddbb4.png" group-title="06 Entertainment",Love After Lockup We TV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-684059c5f36ba25bbd7fb81d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-685f0e1fa7111a932d28f1a6" tvg-name="Love Thy Neighbor" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2d4e1fc3-e339-42c3-a13f-3d5a15342fef/LoveThyNeighbor_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="06 Entertainment",Love Thy Neighbor
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-685f0e1fa7111a932d28f1a6/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-67a1a8ef2358ef4dd5c3018e" tvg-name="Lucha Plus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png" group-title="06 Entertainment",Lucha Plus
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67a1a8ef2358ef4dd5c3018e/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0" tvg-name="Made In Hollywood" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png" group-title="06 Entertainment",Made In Hollywood
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6aa9c4a3083227098739435b" tvg-name="Man City 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9f57b1ce-cc1d-4269-9ed9-b4fc9b4f34d3/ManCity247-FAST-Logo-Mono-WhiteRDX.png" group-title="06 Entertainment",Man City 24/7
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6aa9c4a3083227098739435b/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="60f754f98185580007eb0754" tvg-name="Matlock" tvg-logo="https://images.pluto.tv/channels/60f754f98185580007eb0754/colorLogoPNG_1731836706925.png" group-title="06 Entertainment",Matlock
@@ -951,6 +989,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-666e2178d91d
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60d4edd7b2fdec002c14112d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60d4eddab2fdec002c141131" tvg-name="NEW K.MOVIES" tvg-logo="https://provider-static.plex.tv/epg/cms/production/104dadc6-2e18-4bb5-a606-4b32db242f57/newkmovies_logo_dark_v2.png" group-title="06 Entertainment",NEW K.MOVIES
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60d4eddab2fdec002c141131/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68b9f5a3d60e5dd29263c7ac" tvg-name="NEW KFOOD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="06 Entertainment",NEW KFOOD
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93b7e8061ebfbca58c324" tvg-name="Nikita" tvg-logo="https://provider-static.plex.tv/epg/cms/production/533feb9c-0442-43de-82c2-819ff405bb92/Nikita_Logo_WHT_1500x1000.png" group-title="06 Entertainment",Nikita
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93b7e8061ebfbca58c324/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66b13485a9ef8c41ec0841ac" tvg-name="Nip/Tuck" tvg-logo="https://provider-static.plex.tv/epg/cms/production/455dc800-e86d-422a-9698-2bb2723ad08d/NipTuck_plex_dark_1500x1000.png" group-title="06 Entertainment",Nip/Tuck
@@ -1023,6 +1063,8 @@ https://jmp2.uk/rok-e88ce0afc4f05acc1c35e625128c43e5.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6674b780f04cf4bb9233c918/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66b13a1f4893b3d48c72db19" tvg-name="Primetime Soaps" tvg-logo="https://provider-static.plex.tv/epg/cms/production/095a8052-aeaf-4d68-afcb-9454ed96b8ab/PrimetimeSoaps_plex_dark_1500x1000.png" group-title="06 Entertainment",Primetime Soaps
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66b13a1f4893b3d48c72db19/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6aa775d577a95da9cd6a3006" tvg-name="Pulse" tvg-logo="https://provider-static.plex.tv/epg/cms/production/01a708ab-f4f1-4612-aca9-43686348b630/Plex_Pulse_Logo_Light_1500x1000RDXWHT.png" group-title="06 Entertainment",Pulse
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6aa775d577a95da9cd6a3006/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63628eb88e4b18ca22f897dc" tvg-name="PursuitUP" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png" group-title="06 Entertainment",PursuitUP
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63628eb88e4b18ca22f897dc/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fe27da28c198b002d179199" tvg-name="Qello Concerts" tvg-logo="https://provider-static.plex.tv/2/epg/channels/logos/gracenote/2776f5f6ea5b97b45d515c603a1e810f.png" group-title="06 Entertainment",Qello Concerts
@@ -1095,6 +1137,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62ba4aaff663
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93c22a5c870fb1e88f871/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-614a11bfa6f839154ee3306d" tvg-name="Spark TV Light & Love" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fa25b8fc-3d7e-428e-af71-6369dd1596a7/SparkTV_logo_darkWHTLETTERS.png" group-title="06 Entertainment",Spark TV Light & Love
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-614a11bfa6f839154ee3306d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6349ed0eb1adc4cfa571fd37" tvg-name="SPEEDVISION" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eaf0f82d-10b5-4ad5-b673-caeca5180eab/SV_4C_LOGO_LIGHT_1500x1000.png" group-title="06 Entertainment",SPEEDVISION
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6349ed0eb1adc4cfa571fd37/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64e4084bb5fc5e016613edd4" tvg-name="SPIN" tvg-logo="https://provider-static.plex.tv/epg/cms/production/521ef118-0e08-4a18-a2bd-dcca1119f81c/SPIN_circle_logo_white_attributionrdxv2.png" group-title="06 Entertainment",SPIN
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64e4084bb5fc5e016613edd4/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6216ae22c3bbca2de8704f65" tvg-name="Sports Illustrated TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/61e78adf-40b3-4a6f-9d75-6c9db47248de/SITV_LOGO_PRIMARY_1500X1000.png" group-title="06 Entertainment",Sports Illustrated TV
@@ -1119,6 +1163,8 @@ https://jmp2.uk/rok-8b564fb868f8f1d49a1986123724ef18.m3u8
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a1ac4877649467da169f0a" tvg-name="Strangely Addicting" tvg-logo="https://provider-static.plex.tv/epg/cms/production/230b4df3-e2d8-4995-9377-215649023e8e/StrangelyAddicting_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Strangely Addicting
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a1ac4877649467da169f0a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-644b13a3a1c0a5b2024c8403" tvg-name="Strongman Champions" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" group-title="06 Entertainment",Strongman Champions
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-644b13a3a1c0a5b2024c8403/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d938388061ebfbca58c322" tvg-name="Survive or Die" tvg-logo="https://provider-static.plex.tv/epg/cms/production/56a65f88-7aa4-4dcd-86ca-f9dfdca4d0be/SurviveOrDie_Logo_Dark_1500x1000.png" group-title="06 Entertainment",Survive or Die
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d938388061ebfbca58c322/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6a9512a7f534d4312a699c22" tvg-name="SWAC TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png" group-title="06 Entertainment",SWAC TV
@@ -1153,6 +1199,8 @@ https://jmp2.uk/rok-707e6e216be8369fb30f6960f8cf667e.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d94123a5c870fb1e88f879/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6582a024a90606db3c841b1b" tvg-name="The FBI Files" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7c8f08bd-78d1-45e6-a447-ad9c0142963d/FilmRise_FBIFilesThe_Logo_Color.png" group-title="06 Entertainment",The FBI Files
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6582a024a90606db3c841b1b/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-681620c4a11533c312abacbe" tvg-name="The First 48 by A&E" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7b3bba03-eced-4e52-8627-407fb0406e0d/The_First_48_by_AE_channel_logo_white_RDX.png" group-title="06 Entertainment",The First 48 by A&E
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-681620c4a11533c312abacbe/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="5934441271a0583124d84d704f600bcc" tvg-name="The Graham Norton Show" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5934441271a0583124d84d704f600bcc/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1731009344280_GrahamNorton_HUD_Logo.png" group-title="06 Entertainment",The Graham Norton Show
 https://jmp2.uk/rok-5934441271a0583124d84d704f600bcc.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-698a78e0d77c25ac0d681bbb" tvg-name="The Great British Baking Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/99a71e1f-6a9a-45ec-9a50-3b630ebb6fe7/GBBC_Logo-BWHTRDX.png" group-title="06 Entertainment",The Great British Baking Channel
@@ -1161,12 +1209,16 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-698a78e0d77c
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64b7139c8ec13d5dcb7e6bb2/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fe27da18cdd46002d85efed" tvg-name="The Grio" tvg-logo="https://provider-static.plex.tv/e/epg/channels/logos/gracenote/e2b22c28c76774811fcd7847400aeda6.png" group-title="06 Entertainment",The Grio
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fe27da18cdd46002d85efed/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-654a8041fa75888bea239718" tvg-name="The Librarians" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7a844a53-a5ad-4ef0-9217-24323f0e80de/Channel_Logo_The_Librarians_WHITERDX.png" group-title="06 Entertainment",The Librarians
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-654a8041fa75888bea239718/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="65a6dafb7bdc8d0008473c85" tvg-name="The Lone Ranger" tvg-logo="https://images.pluto.tv/channels/65a6dafb7bdc8d0008473c85/colorLogoPNG.png" group-title="06 Entertainment",The Lone Ranger
 https://jmp2.uk/plu-65a6dafb7bdc8d0008473c85.m3u8
 #EXTINF:-1 tvg-id="5f7794a788d29000079d2f07" tvg-name="The Love Boat" tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" group-title="06 Entertainment",The Love Boat
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 #EXTINF:-1 tvg-id="34b686f999ecaacfbcd91bb5195c3124" tvg-name="The Masked Singer" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/34b686f999ecaacfbcd91bb5195c3124/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1739302196547_MS_ROKU_HUD_Logo_2.png" group-title="06 Entertainment",The Masked Singer
 https://jmp2.uk/rok-34b686f999ecaacfbcd91bb5195c3124.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6515fa752ff655e77635c626" tvg-name="The Osbournes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/800e74ab-7d32-40a7-bfcd-46759da46896/TheOsbournes_Logo_White_1500x1000_-_Harry_Marshall.png" group-title="06 Entertainment",The Osbournes
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6515fa752ff655e77635c626/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6762ec6a4a292357428c1b59" tvg-name="The Outpost" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b7e0f2e6-cc2c-4d32-9e43-908e23018635/Plex_FilmRise_OutpostThe_Logo_ColorRDX.png" group-title="06 Entertainment",The Outpost
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6762ec6a4a292357428c1b59/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69f52ffb6e5708fb20d36d9c" tvg-name="The Prof G Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/883ee6c5-8ed3-41ed-b45f-b39af995fe37/TPGC-Logos_97_.ai_-_Steve_Shannon_WHT_TEXTRDX2.png" group-title="06 Entertainment",The Prof G Channel
@@ -1175,6 +1227,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69f52ffb6e57
 https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66ce3fc059062698a13c39e1" tvg-name="The Sherlock Holmes Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c69f7df3-5f6d-4fa2-b111-0f96df7b7a07/SherlockHolmesChannelThe_Logo_White.png" group-title="06 Entertainment",The Sherlock Holmes Channel
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ce3fc059062698a13c39e1/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62f11395586633e88e3a3274" tvg-name="The Spa" tvg-logo="https://provider-static.plex.tv/epg/cms/production/59eb2e05-e614-4880-a463-5cb254800db9/SPA.png" group-title="06 Entertainment",The Spa
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62f11395586633e88e3a3274/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce" tvg-name="The Walking Dead Universe" tvg-logo="https://provider-static.plex.tv/epg/cms/production/17192c32-77cd-4da0-bc8e-e64836d08592/AMCN_TWDU_Plex_logo_dark_v01.png" group-title="06 Entertainment",The Walking Dead Universe
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68e0371d8bbd79d66c631ab2" tvg-name="The Wiggles" tvg-logo="https://provider-static.plex.tv/epg/cms/production/38d8759c-fb94-4154-ba4d-8450e99662cd/FilmRiseLogo_WigglesClassic_Color_Logo.png" group-title="06 Entertainment",The Wiggles
@@ -1189,12 +1243,18 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1e176f0f1
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ad2b7bf301d72f12e9d1c03/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62ee6eae271f393d2d9f7096" tvg-name="Today's K-Pop" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9508b18a-0b6a-4281-888a-bde4bbfe10cd/Todays_K_Pop.png" group-title="06 Entertainment",Today's K-Pop
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62ee6eae271f393d2d9f7096/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-666e236ace73ed6023b55a17" tvg-name="Todo Crimen" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1861c959-0e05-4dd7-83c2-91966163cc95/TODO_CRIMEN_white__1_.png" group-title="06 Entertainment",Todo Crimen
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-666e236ace73ed6023b55a17/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="85d65e049faebe10370660d3e1cab548" tvg-name="Todo Familia" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/85d65e049faebe10370660d3e1cab548/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790371430420_Todo_Familia_HUD_Logo_260_147px.png" group-title="06 Entertainment",Todo Familia
 https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8
 #EXTINF:-1 tvg-id="db95a237643ea0eea113c6c024515df2" tvg-name="Todo Novelas, Más Pasiones" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/db95a237643ea0eea113c6c024515df2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728506237013_LOGO_TODO_NOVELAS_HUD_260x147SusyGomez.png" group-title="06 Entertainment",Todo Novelas, Más Pasiones
 https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
 #EXTINF:-1 tvg-id="6a2b0edf201df02a8bfea30a" tvg-name="Touched By An Angel" tvg-logo="https://images.pluto.tv/channels/6a2b0edf201df02a8bfea30a/colorLogoPNG_1782947651184.png" group-title="06 Entertainment",Touched By An Angel
 https://jmp2.uk/plu-6a2b0edf201df02a8bfea30a.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6329474265c8569187176338" tvg-name="TRACE Brazuca" tvg-logo="https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png" group-title="06 Entertainment",TRACE Brazuca
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6329474265c8569187176338/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63226c03e67cf9cd9011fcdf" tvg-name="TRACE Latina" tvg-logo="https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png" group-title="06 Entertainment",TRACE Latina
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63226c03e67cf9cd9011fcdf/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6322658be67cf9cd9011fcda" tvg-name="TRACE Urban" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png" group-title="06 Entertainment",TRACE Urban
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6322658be67cf9cd9011fcda/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-61d738b5a7b7c7f703418514" tvg-name="Trailers From Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png" group-title="06 Entertainment",Trailers From Hell
@@ -1251,6 +1311,8 @@ https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 https://jmp2.uk/stvp-US4500003B0
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6515fb621fc969615e69d16e" tvg-name="WipeoutXtra" tvg-logo="https://provider-static.plex.tv/epg/cms/production/570e54aa-3cb9-4676-a11e-5aabb2bca2ce/WipeoutXtra_Logo_Light_1500x1000_-_Harry_Marshall.png" group-title="06 Entertainment",WipeoutXtra
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6515fb621fc969615e69d16e/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-608a2c722957c9002c6a617b" tvg-name="Wired2Fish" tvg-logo="https://provider-static.plex.tv/epg/cms/production/146827c9-ba03-4f25-86b2-d99c501e8227/wired2fish_white.png" group-title="06 Entertainment",Wired2Fish
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-608a2c722957c9002c6a617b/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6502891e8ebe90c9ed73f7a0" tvg-name="Women Behind Bars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f73474ef-6388-4d5e-ade8-5f81f78cb5f8/WomenBehindBars_Logo_Colorrdx.png" group-title="06 Entertainment",Women Behind Bars
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6502891e8ebe90c9ed73f7a0/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68b9f334fc12601028c5651e" tvg-name="World Billiards TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png" group-title="06 Entertainment",World Billiards TV
@@ -1361,6 +1423,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68db6bc5475a
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ea09a39502c5778b828d43/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae580d" tvg-name="FilmRise Sci-Fi" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c7722363-8b90-4f9b-a037-5306a5d194c8/FilmRise_SciFi_1500x1000_Light_Logo.png" group-title="07 Drama",FilmRise Sci-Fi
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae580d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6ac7d3f79bc31041616d22a4" tvg-name="FreeTV Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/46ce7754-f528-420b-b905-5a4ce8c8bd33/FreeTVDrama_Circle_1500x1000_-_Ralph_Campillo.png" group-title="07 Drama",FreeTV Drama
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ac7d3f79bc31041616d22a4/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69727a4631b12b32a91db6b3" tvg-name="FreeTV Horror" tvg-logo="https://provider-static.plex.tv/epg/cms/production/420ddff5-f7d5-4ac5-8a43-722d3c940ed0/FreeTVHorror_Circle_1500x1000_-_Ralph_Campillo_WHITE_ATTRIBUTIONRDX__1_.png" group-title="07 Drama",FreeTV Horror
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69727a4631b12b32a91db6b3/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93a4da5c870fb1e88f86f" tvg-name="Generation Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/13008b9d-bc34-40e6-8bee-fc5e08b68bde/ClassicCinema_WHT_1500x1000.png" group-title="07 Drama",Generation Drama
@@ -1825,8 +1889,6 @@ https://jmp2.uk/rok-645518dc5f92519688baed84d025b14e.m3u8
 https://jmp2.uk/stvp-US2001109K
 #EXTINF:-1 tvg-id="US160000159" tvg-name="Live PD Presents" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US160000159_20261109T015518SQUARE.png" group-title="10 True Crime",Live PD Presents
 https://jmp2.uk/stvp-US160000159
-#EXTINF:-1 tvg-id="68bb164fb3900870ec368759" tvg-name="Living With Evil" tvg-logo="https://images.pluto.tv/channels/68bb164fb3900870ec368759/colorLogoPNG_1785342013286.png" group-title="10 True Crime",Living With Evil
-https://jmp2.uk/plu-68bb164fb3900870ec368759.m3u8
 #EXTINF:-1 tvg-id="US4100035CD" tvg-name="Locked Up Abroad" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100035CD_20260421T133643SQUARE.png" group-title="10 True Crime",Locked Up Abroad
 https://jmp2.uk/stvp-US4100035CD
 #EXTINF:-1 tvg-id="6532e6a9bdf3cf000887ab29" tvg-name="More True Crime" tvg-logo="https://images.pluto.tv/channels/6532e6a9bdf3cf000887ab29/colorLogoPNG.png" group-title="10 True Crime",More True Crime
@@ -1849,8 +1911,6 @@ https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8
 https://jmp2.uk/plu-6ac5067030fb504db0658842.m3u8
 #EXTINF:-1 tvg-id="US2600027AI" tvg-name="Silent Witness & New Tricks" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600027AI_20261006T051031SQUARE.png" group-title="10 True Crime",Silent Witness & New Tricks
 https://jmp2.uk/stvp-US2600027AI
-#EXTINF:-1 tvg-id="6887aaade3703b7d42b64be8" tvg-name="The First 48 by A&E" tvg-logo="https://images.pluto.tv/channels/6887aaade3703b7d42b64be8/colorLogoPNG_1754999153420.png" group-title="10 True Crime",The First 48 by A&E
-https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
 #EXTINF:-1 tvg-id="5aea40b35126c2157123aa64" tvg-name="The New Detectives" tvg-logo="https://images.pluto.tv/channels/5aea40b35126c2157123aa64/colorLogoPNG.png" group-title="10 True Crime",The New Detectives
 https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8
 #EXTINF:-1 tvg-id="US4100030YU" tvg-name="To Catch a Smuggler" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100030YU_20260421T133636SQUARE.png" group-title="10 True Crime",To Catch a Smuggler
@@ -1869,6 +1929,8 @@ https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
 https://jmp2.uk/stvp-USBD700021WG
 #EXTINF:-1 tvg-id="US1900010IY" tvg-name="Celebrity Name Game" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900010IY_20261016T224634SQUARE.png" group-title="11 Game Shows",Celebrity Name Game
 https://jmp2.uk/stvp-US1900010IY
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a" tvg-name="Classic Family Feud" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4a755121-3503-4036-9727-5a301db01c17/Plex_Classic_Family_Feud_Logo_1500x1000-Full_Color_-_Patty_Gopez.png" group-title="11 Game Shows",Classic Family Feud
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="USBB4400017N3" tvg-name="Deal or No Deal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400017N3_20240625T011308SQUARE.png" group-title="11 Game Shows",Deal or No Deal
 https://jmp2.uk/stvp-USBB4400017N3
 #EXTINF:-1 tvg-id="672e4d915534bb0008c50168" tvg-name="Family Feud" tvg-logo="https://images.pluto.tv/channels/672e4d915534bb0008c50168/colorLogoPNG_1732662454856.png" group-title="11 Game Shows",Family Feud
@@ -1877,8 +1939,6 @@ https://jmp2.uk/plu-672e4d915534bb0008c50168.m3u8
 https://jmp2.uk/stvp-US490000330
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5eea605574085f0040ddc782" tvg-name="Game Show Central" tvg-logo="https://provider-static.plex.tv/epg/cms/production/690eb5a5-8a79-4f7a-8b6d-7ab2a01dc1d5/game-show-centralRDX.png" group-title="11 Game Shows",Game Show Central
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea605574085f0040ddc782/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
-#EXTINF:-1 tvg-id="69699ae5d301d54fb3dc1499" tvg-name="GrowthDay Network" tvg-logo="https://images.pluto.tv/channels/69699ae5d301d54fb3dc1499/colorLogoPNG_1772167334184.png" group-title="11 Game Shows",GrowthDay Network
-https://jmp2.uk/plu-69699ae5d301d54fb3dc1499.m3u8
 #EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-name="HSN" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="11 Game Shows",HSN
 https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8
 #EXTINF:-1 tvg-id="5e9decb953e157000752321c" tvg-name="Judge Nosey" tvg-logo="https://images.pluto.tv/channels/5e9decb953e157000752321c/colorLogoPNG.png" group-title="11 Game Shows",Judge Nosey
@@ -1955,6 +2015,8 @@ https://jmp2.uk/stvp-US33000171M
 https://jmp2.uk/stvp-USBC39000204J
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63ec15d6290593c3fc279f4a" tvg-name="Military Heroes Presented By History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/45a16f23-86c2-4853-bcb6-c462b96d7959/MilitaryHeroes-Channel-Logo-_Light_-1500x1000px.png" group-title="12 Documentary",Military Heroes Presented By History
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63ec15d6290593c3fc279f4a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-67ae8ad1a9b2dfa7f83e17d6" tvg-name="Modern Innovations by History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7fd8ebf6-610f-472c-b2ce-1dc327122ef7/Modern_Innovations_by_History_General_Market_Launch_Channel_logo_color_RDX.png" group-title="12 Documentary",Modern Innovations by History
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ae8ad1a9b2dfa7f83e17d6/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63c97da7187b3c9f3581fdfd" tvg-name="Modern Marvels by History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aaf9646c-8418-4756-af50-9bd7eac5ef28/Modern_Marvels_logo_wht_text_color.png" group-title="12 Documentary",Modern Marvels by History
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97da7187b3c9f3581fdfd/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="USBB5200025DO" tvg-name="Modern Marvels Presented by History" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200025DO_20261113T181328SQUARE.png" group-title="12 Documentary",Modern Marvels Presented by History
@@ -2159,8 +2221,8 @@ https://jmp2.uk/stvp-USBC2400019EF
 https://jmp2.uk/plu-6aaadf258cc64f2b2b7dbe3c.m3u8
 #EXTINF:-1 tvg-id="USAJ3504502A" tvg-name="Anime All day" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504502A_20260421T141927SQUARE.png" group-title="14 Anime",Anime All day
 https://jmp2.uk/stvp-USAJ3504502A
-#EXTINF:-1 tvg-id="US15000032I" tvg-name="ANIME x HIDIVE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US15000032I_20260421T141933SQUARE.png" group-title="14 Anime",ANIME x HIDIVE
-https://jmp2.uk/stvp-US15000032I
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf" tvg-name="ANIME x HIDIVE" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/666de197b5e5c34842b3a94ae5a12634.png" group-title="14 Anime",ANIME x HIDIVE
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a3c5fa46276c42ac6726b27" tvg-name="Big A Anime" tvg-logo="https://images.pluto.tv/channels/6a3c5fa46276c42ac6726b27/colorLogoPNG_1785178474278.png" group-title="14 Anime",Big A Anime
 https://jmp2.uk/plu-6a3c5fa46276c42ac6726b27.m3u8
 #EXTINF:-1 tvg-id="US1700027JI" tvg-name="BizaarTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700027JI_20251013T235657SQUARE.png" group-title="14 Anime",BizaarTV
@@ -2277,6 +2339,8 @@ https://jmp2.uk/stvp-USBD3500016NH
 https://jmp2.uk/stvp-USBD3500009Y3
 #EXTINF:-1 tvg-id="8e04e4c0e2cd5fe49b087a6ce5fd0d91" tvg-name="TikTok Radio" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8e04e4c0e2cd5fe49b087a6ce5fd0d91/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1719497617582_11110_SM_TikTokRadio_Logo_260x147_V02.png" group-title="15 Music",TikTok Radio
 https://jmp2.uk/rok-8e04e4c0e2cd5fe49b087a6ce5fd0d91.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6aaa1f33083227098739435d" tvg-name="VEEPS Concert Pass" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png" group-title="15 Music",VEEPS Concert Pass
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6aaa1f33083227098739435d/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="USBD300011KQ" tvg-name="Vevo '70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300011KQ_20260303T094202SQUARE.png" group-title="15 Music",Vevo '70s
 https://jmp2.uk/stvp-USBD300011KQ
 #EXTINF:-1 tvg-id="USBD300012YC" tvg-name="Vevo '80s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300012YC_20260303T094205SQUARE.png" group-title="15 Music",Vevo '80s
@@ -2745,6 +2809,8 @@ https://jmp2.uk/stvp-USBD3500013DG
 https://jmp2.uk/stvp-US1400014N9
 #EXTINF:-1 tvg-id="USBD3500027DS" tvg-name="ZenLIFE by Stingray" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500027DS_20251125T030847SQUARE.png" group-title="22 Ambient",ZenLIFE by Stingray
 https://jmp2.uk/stvp-USBD3500027DS
+#EXTINF:-1 tvg-id="berlin-alexanderplatz" tvg-name="Berlin, Germany - Alexanderplatz" group-title="23 Holiday Cams",Berlin, Germany - Alexanderplatz
+https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh_hub.m3u8
 #EXTINF:-1 tvg-id="US3600006IN" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600006IN_20261102T091154SQUARE.png" group-title="23 Holiday Cams",Christmas Vibes
 https://jmp2.uk/stvp-US3600006IN
 #EXTINF:-1 tvg-id="5bf48085851dd5632e2f7b4d" tvg-name="Crackling Fireplace" tvg-logo="https://images.pluto.tv/channels/5bf48085851dd5632e2f7b4d/colorLogoPNG.png" group-title="23 Holiday Cams",Crackling Fireplace
@@ -2763,10 +2829,20 @@ https://stream.resortcams.com/live/helenga3.stream/playlist.m3u8
 https://stream.resortcams.com/live/helenga2.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="US3600005FR" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261102T091205SQUARE.png" group-title="23 Holiday Cams",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-US3600005FR
+#EXTINF:-1 tvg-id="klagenfurt-neuer-platz" tvg-name="Klagenfurt, Austria - Neuer Platz" group-title="23 Holiday Cams",Klagenfurt, Austria - Neuer Platz
+https://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="krakow-rynek" tvg-name="Krakow, Poland - Rynek Główny" group-title="23 Holiday Cams",Krakow, Poland - Rynek Główny
+https://hoktastream1.webcamera.pl/krakow_cam_da9ab3/krakow_cam_da9ab3.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="US2900004L2" tvg-name="Luxe Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900004L2_20241210T013914SQUARE.png" group-title="23 Holiday Cams",Luxe Fireplace Vibes
 https://jmp2.uk/stvp-US2900004L2
+#EXTINF:-1 tvg-id="schwerin-alter-garten" tvg-name="Schwerin, Germany - Alter Garten" group-title="23 Holiday Cams",Schwerin, Germany - Alter Garten
+https://h057.video-stream-hosting.de/sisschwerin-rtplive/_definst_/mp4:camera1.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="USBD3500038R6" tvg-name="Stingray Holidayscapes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20261102T091133SQUARE.png" group-title="23 Holiday Cams",Stingray Holidayscapes
 https://jmp2.uk/stvp-USBD3500038R6
+#EXTINF:-1 tvg-id="zakopane-krupowki" tvg-name="Zakopane, Poland - Krupówki" group-title="23 Holiday Cams",Zakopane, Poland - Krupówki
+https://hoktastream4.webcamera.pl/zakopane_cam_cd5b2d/zakopane_cam_cd5b2d.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="zakopane-krupowki-dolne" tvg-name="Zakopane, Poland - Krupówki Dolne" group-title="23 Holiday Cams",Zakopane, Poland - Krupówki Dolne
+https://hoktastream5.webcamera.pl/krupowki2_cam_62169a/krupowki2_cam_62169a.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="app-ski-mtn-ice-skating" tvg-name="Appalachian Ski Mtn - Ice Skating" group-title="24 Ski & Mountain Cams",Appalachian Ski Mtn - Ice Skating
 https://stream.resortcams.com/live/appskimtn.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="app-ski-mtn-slope" tvg-name="Appalachian Ski Mtn - Slope" group-title="24 Ski & Mountain Cams",Appalachian Ski Mtn - Slope
@@ -2851,3 +2927,23 @@ https://stream.resortcams.com/live/smil:winterplace3.smil/playlist.m3u8
 https://stream.resortcams.com/live/wispresortmountainpark.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="wisp-resort" tvg-name="Wisp - Resort" tvg-logo="https://www.resortcams.com/wp-content/uploads/2014/08/wisp-whats-new.jpg" group-title="24 Ski & Mountain Cams",Wisp - Resort
 https://stream.resortcams.com/live/wispresort.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="alpe-dhuez-tv" tvg-name="Alpe d'Huez, France - Alpe d'Huez TV" group-title="25 International Ski & Mountain Cams",Alpe d'Huez, France - Alpe d'Huez TV
+https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
+#EXTINF:-1 tvg-id="elbigenalp-bernhardseck" tvg-name="Elbigenalp, Austria - Bernhardseck Hütte" group-title="25 International Ski & Mountain Cams",Elbigenalp, Austria - Bernhardseck Hütte
+https://h057.video-stream-hosting.de/tourismusverbandlechtal-rtplive/_definst_/mp4:camera4.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="holzgau-lechtal" tvg-name="Holzgau, Austria - Lechtal" group-title="25 International Ski & Mountain Cams",Holzgau, Austria - Lechtal
+https://h057.video-stream-hosting.de/tourismusverbandlechtal-rtplive/_definst_/mp4:camera3.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ischgl-tv" tvg-name="Ischgl, Austria - Ischgl TV" group-title="25 International Ski & Mountain Cams",Ischgl, Austria - Ischgl TV
+https://streaming18.huberwebmedia.at/LiveApp/streams/livestream.m3u8
+#EXTINF:-1 tvg-id="karpacz-panorama" tvg-name="Karpacz, Poland - Panorama" group-title="25 International Ski & Mountain Cams",Karpacz, Poland - Panorama
+https://hoktastream2.webcamera.pl/karpacz_cam_ab594f/karpacz_cam_ab594f.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="kasprowy-chairlift" tvg-name="Kasprowy Wierch, Poland - Chairlift" group-title="25 International Ski & Mountain Cams",Kasprowy Wierch, Poland - Chairlift
+https://hoktastream2.webcamera.pl/pkl_cam_419293/pkl_cam_419293.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="kasprowy-panorama" tvg-name="Kasprowy Wierch, Poland - Tatra Panorama" group-title="25 International Ski & Mountain Cams",Kasprowy Wierch, Poland - Tatra Panorama
+https://hoktastream2.webcamera.pl/pkl_cam_72b29d/pkl_cam_72b29d.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="stanzach-lechtal" tvg-name="Stanzach, Austria - Lechtal" group-title="25 International Ski & Mountain Cams",Stanzach, Austria - Lechtal
+https://h057.video-stream-hosting.de/tourismusverbandlechtal-rtplive/_definst_/mp4:camera2.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="steeg-lechtal" tvg-name="Steeg, Austria - Lechtal" group-title="25 International Ski & Mountain Cams",Steeg, Austria - Lechtal
+https://h057.video-stream-hosting.de/tourismusverbandlechtal-rtplive/_definst_/mp4:steeg.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="wisla-hotel-stok" tvg-name="Wisła, Poland - Hotel Stok" group-title="25 International Ski & Mountain Cams",Wisła, Poland - Hotel Stok
+https://hoktastream4.webcamera.pl/hotelstok_cam_77f104/hotelstok_cam_77f104.stream/playlist.m3u8
