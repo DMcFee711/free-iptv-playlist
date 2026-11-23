@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/us.xml.gz,https://i.mjh.nz/SamsungTVPlus/us.xml.gz,https://i.mjh.nz/Plex/us.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://i.mjh.nz/world/epg.xml.gz"
-# Generated 2026-11-21 10:53 EST — legal US free/FAST channels for TiviMate
+# Generated 2026-11-23 04:00 EST — legal US free/FAST channels for TiviMate
 # Sources: Pluto TV, Samsung TV Plus, Plex, Roku (official FAST) + selected public/PBS streams + curated holiday/ski webcams
 #EXTINF:-1 tvg-id="USBC39000171G" tvg-name="ABC News Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="01 News",ABC News Live
 https://jmp2.uk/stvp-USBC39000171G
@@ -841,6 +841,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a8786c4fa0d
 https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f8746eabd529300418246d9" tvg-name="GUSTOTV" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/dab1a7cb1336ecbd21e804d506b3ba61.png" group-title="06 Entertainment",GUSTOTV
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f8746eabd529300418246d9/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6244cf3c742b0d58cd4f2514" tvg-name="Hallmark Movies & More" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="06 Entertainment",Hallmark Movies & More
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6244cf3c742b0d58cd4f2514/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="628e685ba3811100070551a8" tvg-name="Hallmark Movies & More Holiday Favorites" tvg-logo="https://images.pluto.tv/channels/628e685ba3811100070551a8/colorLogoPNG_1793556772258.png" group-title="06 Entertainment",Hallmark Movies & More Holiday Favorites
 https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
 #EXTINF:-1 tvg-id="5f7794162a4559000781fc12" tvg-name="Happy Days" tvg-logo="https://images.pluto.tv/channels/5f7794162a4559000781fc12/colorLogoPNG_1731835352299.png" group-title="06 Entertainment",Happy Days
@@ -1041,6 +1043,8 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65bd5a538314
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6154a863e3e4d9577f96b31a/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62f13eeded056a1db9ef3d54" tvg-name="Nothin' But 90s" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png" group-title="06 Entertainment",Nothin' But 90s
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62f13eeded056a1db9ef3d54/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-68e03ae418c739b4d91a6a57" tvg-name="Novelas de Siempre" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4104a44f-21ec-4ee6-8eca-7d151cfbd85d/Novelas_de_Siempre_Channel-Icon_ColorRDX.png" group-title="06 Entertainment",Novelas de Siempre
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68e03ae418c739b4d91a6a57/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64d4e82ac5d4668c9cb7b5df" tvg-name="Novelisima" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png" group-title="06 Entertainment",Novelisima
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64d4e82ac5d4668c9cb7b5df/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="b55fbe1ff60e55a688fdaa35dd790083" tvg-name="Novelísima" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b55fbe1ff60e55a688fdaa35dd790083/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694639520137_1662507545593_RC_Novelisima_HUD_logo_260x147.png" group-title="06 Entertainment",Novelísima
@@ -1483,6 +1487,8 @@ https://jmp2.uk/stvp-US39000218V
 https://jmp2.uk/stvp-US4200004KK
 #EXTINF:-1 tvg-id="6a2b0e66c2b638404f0a4ffb" tvg-name="Ghost Whisperer" tvg-logo="https://images.pluto.tv/channels/6a2b0e66c2b638404f0a4ffb/colorLogoPNG_1782946863231.png" group-title="07 Drama",Ghost Whisperer
 https://jmp2.uk/plu-6a2b0e66c2b638404f0a4ffb.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63489a771159f6a5ce819b7b" tvg-name="Grjngo - Western Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0572c2c0-36cd-432f-8f7c-eabecb83f553/Grjngo-Westernfilme_logo_light_-_Toni_Newesil.png" group-title="07 Drama",Grjngo - Western Movies
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63489a771159f6a5ce819b7b/?X-Plex-Token=mKPCfNH3pfa4T86ymrY2
 #EXTINF:-1 tvg-id="USBC4400006BR" tvg-name="Haunt TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400006BR_20241014T232155SQUARE.png" group-title="07 Drama",Haunt TV
 https://jmp2.uk/stvp-USBC4400006BR
 #EXTINF:-1 tvg-id="USBB2900003O3" tvg-name="Heartland" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2900003O3_20261008T213504SQUARE.png" group-title="07 Drama",Heartland
@@ -2986,13 +2992,13 @@ https://h057.video-stream-hosting.de/tourismusverbandlechtal-rtplive/_definst_/m
 #EXTINF:-1 tvg-id="iceland-akureyri-hlidarfjall" tvg-name="Iceland - Akureyri - Hlíðarfjall" group-title="25 International Ski & Mountain Cams",Iceland - Akureyri - Hlíðarfjall
 https://s175.ipcamlive.com/streams/afydvnqvlg8ojs5ik/stream.m3u8
 #EXTINF:-1 tvg-id="iceland-skjaldbreidur" tvg-name="Iceland - Skjaldbreiður" group-title="25 International Ski & Mountain Cams",Iceland - Skjaldbreiður
-https://s29.ipcamlive.com/streams/1dvmopgtkohkns3aj/stream.m3u8
+https://s29.ipcamlive.com/streams/1dguok049saldmulo/stream.m3u8
 #EXTINF:-1 tvg-id="iceland-stykkisholmur" tvg-name="Iceland - Stykkishólmur" group-title="25 International Ski & Mountain Cams",Iceland - Stykkishólmur
-https://s172.ipcamlive.com/streams/acdcgbf6wo5can7mb/stream.m3u8
+https://s171.ipcamlive.com/streams/abji5hp2pzlu6aaxj/stream.m3u8
 #EXTINF:-1 tvg-id="iceland-vestmannaeyjar-harbour" tvg-name="Iceland - Vestmannaeyjar - Harbour" group-title="25 International Ski & Mountain Cams",Iceland - Vestmannaeyjar - Harbour
 https://s123.ipcamlive.com/streams/7blwgqertkiwyubaj/stream.m3u8
 #EXTINF:-1 tvg-id="iceland-vestmannaeyjar-heimaklettur" tvg-name="Iceland - Vestmannaeyjar - Heimaklettur" group-title="25 International Ski & Mountain Cams",Iceland - Vestmannaeyjar - Heimaklettur
-https://s68.ipcamlive.com/streams/446vuxbiaw2stmp07/stream.m3u8
+https://s1.ipcamlive.com/streams/018otykcpawqrmqrd/stream.m3u8
 #EXTINF:-1 tvg-id="iceland-thingvallavatn" tvg-name="Iceland - Þingvallavatn" group-title="25 International Ski & Mountain Cams",Iceland - Þingvallavatn
 https://s149.ipcamlive.com/streams/95txcopdh9gpygdvt/stream.m3u8
 #EXTINF:-1 tvg-id="ischgl-tv" tvg-name="Ischgl, Austria - Ischgl TV" group-title="25 International Ski & Mountain Cams",Ischgl, Austria - Ischgl TV
