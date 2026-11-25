@@ -1,6 +1,6 @@
-#EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/us.xml.gz,https://i.mjh.nz/SamsungTVPlus/us.xml.gz,https://i.mjh.nz/Plex/us.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://i.mjh.nz/world/epg.xml.gz"
-# Generated 2026-11-23 09:27 EST — legal US free/FAST channels for TiviMate
-# Sources: Pluto TV, Samsung TV Plus, Plex, Roku (official FAST) + selected public/PBS streams + curated holiday/ski webcams
+#EXTM3U url-tvg="https://i.mjh.nz/PlutoTV/us.xml.gz,https://i.mjh.nz/SamsungTVPlus/us.xml.gz,https://i.mjh.nz/Plex/us.xml.gz,https://i.mjh.nz/Roku/all.xml.gz,https://i.mjh.nz/world/epg.xml.gz,https://i.mjh.nz/PlutoTV/gb.xml.gz,https://i.mjh.nz/PlutoTV/it.xml.gz,https://i.mjh.nz/SamsungTVPlus/gb.xml.gz,https://i.mjh.nz/SamsungTVPlus/kr.xml.gz"
+# Generated 2026-11-25 18:22 EST — legal US free/FAST channels for TiviMate
+# Sources: Pluto TV, Samsung TV Plus, Plex, Roku (official FAST) + selected public/PBS streams + curated holiday/ski webcams + selected overseas holiday channels
 #EXTINF:-1 tvg-id="USBC39000171G" tvg-name="ABC News Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png" group-title="01 News",ABC News Live
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-egloz8rlkeii2.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=USBC39000171G
 #EXTINF:-1 tvg-id="50b18dea9c5c51568c1343fcd3d88ec9" tvg-name="ABC7 Sarasota" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/50b18dea9c5c51568c1343fcd3d88ec9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746557592232_WWSB_EPG_Hud_LogoWWSB_HUD_logo_260x147_Centered.png" group-title="01 News",ABC7 Sarasota
@@ -2861,6 +2861,10 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-aq6563tzwvck1.m3u8?ads.devic
 https://jmp2.uk/plu-5bf48085851dd5632e2f7b4d.m3u8
 #EXTINF:-1 tvg-id="614501c653ceee000772b0ca" tvg-name="Festive Fireplace" tvg-logo="https://images.pluto.tv/channels/614501c653ceee000772b0ca/colorLogoPNG.png" group-title="23 Holiday Cams",Festive Fireplace
 https://jmp2.uk/plu-614501c653ceee000772b0ca.m3u8
+#EXTINF:-1 tvg-id="5bd8282253ed2c6334ea10fa" tvg-name="Fireplace" tvg-logo="https://images.pluto.tv/channels/5bd8282253ed2c6334ea10fa/colorLogoPNG.png" group-title="23 Holiday Cams",Fireplace
+https://jmp2.uk/plu-5bd8282253ed2c6334ea10fa.m3u8
+#EXTINF:-1 tvg-id="KRBD44000025L" tvg-name="Fireplace 4K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" group-title="23 Holiday Cams",Fireplace 4K
+https://cc-0eowrlibr9f50.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0eowrlibr9f50/BRJW/Amagi/Samsung/Fireplace_4K_SONO20_US/Fireplace_4K_SONO20.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=KRBD44000025L
 #EXTINF:-1 tvg-id="USBA3800004EL" tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png" group-title="23 Holiday Cams",Fireplace Vibes
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-zxx1fpx4ttlxj.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=USBA3800004EL
 #EXTINF:-1 tvg-id="gatlinburg-summit" tvg-name="Gatlinburg - Summit" tvg-logo="https://www.resortcams.com/wp-content/uploads/2021/05/gatlinburg-summit-featured.jpg" group-title="23 Holiday Cams",Gatlinburg - Summit
@@ -2879,10 +2883,16 @@ https://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/p
 https://hoktastream1.webcamera.pl/krakow_cam_da9ab3/krakow_cam_da9ab3.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="US2900004L2" tvg-name="Luxe Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900004L2_20241210T013914SQUARE.png" group-title="23 Holiday Cams",Luxe Fireplace Vibes
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-vcskr2m2u79xw.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=US2900004L2
+#EXTINF:-1 tvg-id="612ce23f51cce000078eeed5" tvg-name="Pluto TV Fireplace" tvg-logo="https://images.pluto.tv/channels/612ce23f51cce000078eeed5/colorLogoPNG.png" group-title="23 Holiday Cams",Pluto TV Fireplace
+https://jmp2.uk/plu-612ce23f51cce000078eeed5.m3u8
 #EXTINF:-1 tvg-id="schwerin-alter-garten" tvg-name="Schwerin, Germany - Alter Garten" group-title="23 Holiday Cams",Schwerin, Germany - Alter Garten
 https://h057.video-stream-hosting.de/sisschwerin-rtplive/_definst_/mp4:camera1.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="USBD3500038R6" tvg-name="Stingray Holidayscapes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20261102T091133SQUARE.png" group-title="23 Holiday Cams",Stingray Holidayscapes
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-3ymrlzf24cs6u.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=USBD3500038R6
+#EXTINF:-1 tvg-id="64c37e710e086a0009e824ab" tvg-name="That's Christmas" tvg-logo="https://images.pluto.tv/channels/64c37e710e086a0009e824ab/colorLogoPNG_1793547746725.png" group-title="23 Holiday Cams",That's Christmas
+https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
+#EXTINF:-1 tvg-id="GB36000101C" tvg-name="Vevo Christmas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB36000101C_20261117T041810SQUARE.png" group-title="23 Holiday Cams",Vevo Christmas
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-9y50qlv5xjube.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=GB36000101C
 #EXTINF:-1 tvg-id="zakopane-krupowki" tvg-name="Zakopane, Poland - Krupówki" group-title="23 Holiday Cams",Zakopane, Poland - Krupówki
 https://hoktastream4.webcamera.pl/zakopane_cam_cd5b2d/zakopane_cam_cd5b2d.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="zakopane-krupowki-dolne" tvg-name="Zakopane, Poland - Krupówki Dolne" group-title="23 Holiday Cams",Zakopane, Poland - Krupówki Dolne
