@@ -2941,6 +2941,12 @@ https://stream.resortcams.com/live/blowingrock.stream/playlist.m3u8
 https://stream.resortcams.com/live/brevard.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="hawksnest" tvg-name="Hawksnest - Seven Devils" group-title="24 Ski & Mountain Cams",Hawksnest - Seven Devils
 https://stream.resortcams.com/live/hawksnest.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="lake-louise-base-area" tvg-name="Lake Louise - Base Area" group-title="24 Ski & Mountain Cams",Lake Louise - Base Area
+https://streamer3.brownrice.com/lakelouisebasearea/lakelouisebasearea.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="lake-louise-pipestone" tvg-name="Lake Louise - Pipestone" group-title="24 Ski & Mountain Cams",Lake Louise - Pipestone
+https://streamer3.brownrice.com/lakelouisepipestonetop/lakelouisepipestonetop.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="lake-louise-ptarmigan-top" tvg-name="Lake Louise - Ptarmigan Top" group-title="24 Ski & Mountain Cams",Lake Louise - Ptarmigan Top
+https://streamer8.brownrice.com/ptarmiganbackside/ptarmiganbackside.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="massanutten-base" tvg-name="Massanutten - Base" group-title="24 Ski & Mountain Cams",Massanutten - Base
 https://stream.resortcams.com/live/massresort1.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="massanutten-summit" tvg-name="Massanutten - Summit" tvg-logo="https://www.resortcams.com/wp-content/uploads/2024/01/massanutten-summit-featured.png" group-title="24 Ski & Mountain Cams",Massanutten - Summit
